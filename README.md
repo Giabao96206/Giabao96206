@@ -25,13 +25,11 @@
 
 <!-- ==================== DIVIDER ==================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:00D9FF&height=3"/>
+<img width="100%" src="./assets/divider.svg" alt=""/>
 
 <!-- ==================== ABOUT ME ==================== -->
 
 ## ⌜ 👨‍💻 自己紹介 — About Me ⌟
-
-<img align="right" width="320" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 
 はじめまして！**Gia Bao（バオ）** です。
 
@@ -41,7 +39,7 @@
 
 現在はWebアプリケーションの開発とAIモデルの学習・評価に取り組んでいます。
 
-<br clear="right"/>
+<p align="center"><img width="100%" src="./assets/terminal.svg" alt="Developer terminal illustration"/></p>
 
 ```typescript
 const GiaBao = {
@@ -87,9 +85,11 @@ const GiaBao = {
 
 </div>
 
+<p align="center"><img width="100%" src="./assets/neural-network.svg" alt="Animated neural network illustration"/></p>
+
 <!-- ==================== TECH STACK ==================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:00D9FF&height=3"/>
+<img width="100%" src="./assets/divider.svg" alt=""/>
 
 ## ⌜ ⚡ 技術スタック — Tech Arsenal ⌟
 
@@ -157,7 +157,7 @@ const GiaBao = {
 
 <!-- ==================== PROJECTS ==================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:00D9FF&height=3"/>
+<img width="100%" src="./assets/divider.svg" alt=""/>
 
 ## ⌜ 🚀 開発プロジェクト — Featured Projects ⌟
 
@@ -367,16 +367,11 @@ Raspberry Pi 4を用いたAI・IoTシステム。
 
 </div>
 
-```text
-Precision      ██████████████████░░  91.8%
-Recall         █████████████████░░░  85.1%
-mAP@50         ██████████████████░░  88.3%
-mAP@50-95      ███████████████░░░░░  73.3%
-```
+<p align="center"><img width="100%" src="./assets/model-performance.svg" alt="YOLO26n evaluation: Precision 91.8%, Recall 85.1%, mAP50 88.3%, mAP50-95 73.3%"/></p>
 
 <!-- ==================== RESEARCH ==================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:00D9FF&height=3"/>
+<img width="100%" src="./assets/divider.svg" alt=""/>
 
 ## ⌜ 🔬 研究分野 — Research Interests ⌟
 
@@ -404,7 +399,7 @@ mAP@50-95      ███████████████░░░░░  73.
 
 <!-- ==================== GITHUB STATS ==================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:00D9FF&height=3"/>
+<img width="100%" src="./assets/divider.svg" alt=""/>
 
 ## ⌜ 📊 GitHub 統計 — GitHub Analytics ⌟
 
@@ -444,6 +439,14 @@ mAP@50-95      ███████████████░░░░░  73.
 
 </div>
 
+## ⌜ 🕹️ GitHub Arcade ⌟
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Giabao96206/Giabao96206/arcade/pacman-contribution-graph-dark.svg"/><img width="100%" src="https://raw.githubusercontent.com/Giabao96206/Giabao96206/arcade/pacman-contribution-graph.svg" alt="Pac-Man contribution animation"/></picture></p>
+
+## ⌜ 🌃 3D Contribution City ⌟
+
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/Giabao96206/Giabao96206/city/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution city"/></p>
+
 <!-- ==================== PROFILE SUMMARY ==================== -->
 
 ## ⌜ 🌌 開発プロフィール — Profile Summary ⌟
@@ -464,7 +467,7 @@ mAP@50-95      ███████████████░░░░░  73.
 
 <!-- ==================== CONTACT ==================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:7C3AED,100:00D9FF&height=3"/>
+<img width="100%" src="./assets/divider.svg" alt=""/>
 
 ## ⌜ 🌏 連絡先 — Connect With Me ⌟
 
@@ -499,6 +502,8 @@ mAP@50-95      ███████████████░░░░░  73.
 </a>
 
 </div>
+
+<p align="center"><img width="100%" src="./assets/matrix.svg" alt="Japanese digital rain animation"/></p>
 
 <!-- ==================== FOOTER ==================== -->
 
