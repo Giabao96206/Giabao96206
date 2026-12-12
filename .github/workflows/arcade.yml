@@ -2,6 +2,10 @@ name: GitHub Arcade
 on:
   schedule:
     - cron: '27 1 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/arcade.yml'
   workflow_dispatch:
 jobs:
   generate:
